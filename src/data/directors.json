@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "Christopher Nolan",
+    "bio": "Renowned British-American filmmaker known for complex narratives and technical innovation.",
+    "movies": [
+      {
+        "id": 1,
+        "title": "Inception",
+        "year": 2010,
+        "genre": "Sci-Fi",
+        "description": "A skilled thief who steals corporate secrets through dream-sharing technology."
+      },
+      {
+        "id": 2,
+        "title": "The Dark Knight",
+        "year": 2008,
+        "genre": "Action",
+        "description": "Batman faces off against the Joker, a criminal mastermind."
+      },
+      {
+        "id": 3,
+        "title": "Interstellar",
+        "year": 2014,
+        "genre": "Sci-Fi",
+        "description": "A team of astronauts travel through a wormhole in search of a new habitable planet."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Quentin Tarantino",
+    "bio": "American filmmaker celebrated for stylish dialogue and non-linear storytelling.",
+    "movies": [
+      {
+        "id": 1,
+        "title": "Pulp Fiction",
+        "year": 1994,
+        "genre": "Crime",
+        "description": "The lives of two mob hitmen, a boxer, and a gangster's wife intertwine."
+      },
+      {
+        "id": 2,
+        "title": "Kill Bill",
+        "year": 2003,
+        "genre": "Action",
+        "description": "A bride on a mission of vengeance against her former assassination squad."
+      },
+      {
+        "id": 3,
+        "title": "Django Unchained",
+        "year": 2012,
+        "genre": "Western",
+        "description": "A freed slave teams up with a bounty hunter to rescue his wife."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Steven Spielberg",
+    "bio": "Legendary American director known for blockbuster films and historical dramas.",
+    "movies": [
+      {
+        "id": 1,
+        "title": "Jaws",
+        "year": 1975,
+        "genre": "Thriller",
+        "description": "A police chief battles a massive great white shark."
+      },
+      {
+        "id": 2,
+        "title": "Schindler's List",
+        "year": 1993,
+        "genre": "Drama",
+        "description": "A German businessman saves a thousand Jewish prisoners during the Holocaust."
+      },
+      {
+        "id": 3,
+        "title": "E.T.",
+        "year": 1982,
+        "genre": "Sci-Fi",
+        "description": "A boy befriends an extraterrestrial who is stranded on Earth."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Martin Scorsese",
+    "bio": "Italian-American filmmaker known for crime dramas and psychological thrillers.",
+    "movies": [
+      {
+        "id": 1,
+        "title": "Goodfellas",
+        "year": 1990,
+        "genre": "Crime",
+        "description": "The rise and fall of a mobster told from his perspective."
+      },
+      {
+        "id": 2,
+        "title": "The Departed",
+        "year": 2006,
+        "genre": "Crime",
+        "description": "An undercover cop and a mole in the police attempt to identify each other."
+      },
+      {
+        "id": 3,
+        "title": "Taxi Driver",
+        "year": 1976,
+        "genre": "Drama",
+        "description": "A mentally unstable taxi driver plans a violent action."
+      }
+    ]
+  }
+]
